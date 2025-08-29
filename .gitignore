@@ -1,9 +1,11 @@
+# macOS
 .DS_Store
-node_modules
-/dist
 
+# Node.js
+node_modules/
+dist/
 
-# local env files
+# Local env files
 .env.local
 .env.*.local
 
@@ -13,11 +15,23 @@ yarn-debug.log*
 yarn-error.log*
 pnpm-debug.log*
 
+# Temporary files
+*.tmp
+*.temp
+
+# Webpack cache
+.webpack/
+
 # Editor directories and files
-.idea
-.vscode
+.idea/
+.vscode/
 *.suo
 *.ntvs*
 *.njsproj
 *.sln
 *.sw?
+Thumbs.db
+
+# Cache directories
+.npm/
+.yarn/

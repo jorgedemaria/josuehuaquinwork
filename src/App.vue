@@ -1,30 +1,34 @@
 <template>
-  <nav>
-    <router-link to="/">Home</router-link> |
-    <router-link to="/about">About</router-link>
-  </nav>
-  <router-view />
+  <div id="app" class="mx-5 md:mx-10">
+    <NavBar />
+    <!-- Añade el mode="out-in" para que funcione la animación entre rutas -->
+    <transition name="custom-slide" mode="out-in">
+      <router-view />
+    </transition>
+  </div>
 </template>
 
+<script>
+import NavBar from "./components/NavBar.vue";
+
+export default {
+  components: {
+    NavBar,
+  },
+};
+</script>
+
 <style>
-#app {
-  font-family: Avenir, Helvetica, Arial, sans-serif;
-  -webkit-font-smoothing: antialiased;
-  -moz-osx-font-smoothing: grayscale;
-  text-align: center;
-  color: #2c3e50;
-}
+/* Estilos generales */
 
-nav {
-  padding: 30px;
+/* Usar slideInLeft de Animate.css */
+.custom-slide-enter-active {
+  animation: slideInLeft 0.5s; /* Animación al entrar */
 }
-
-nav a {
-  font-weight: bold;
-  color: #2c3e50;
+.custom-slide-leave-active {
+  animation: slideOutRight 0.5s; /* Animación al salir (puedes cambiarla según lo que quieras) */
 }
-
-nav a.router-link-exact-active {
-  color: #42b983;
+* {
+  text-transform: lowercase;
 }
 </style>

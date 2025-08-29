@@ -1,0 +1,15 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* styles.css o tu archivo CSS principal */
+@import url('https://fonts.googleapis.com/css2?family=Gowun+Batang:wght@400;700&display=swap');
+@import url("https://fonts.googleapis.com/css2?family=Space+Mono:wght@400;700&display=swap");
+
+#app {
+  font-family: "Space Mono", monospace; /* Usa la fuente en el body o en otros elementos */
+}
+
+#titles{ 
+    font-family: 'Gowun Batang', serif; /* Aplica Gowun Batang al body */
+}
